@@ -23,3 +23,4 @@ $ eval $(weave env)
 $ weave connect <PRIVATE IP OF OTHER HOST>
 $ weave connect <PRIVATE IP OF OTHER OTHER HOST>
 ```
+- `$ weave status`
